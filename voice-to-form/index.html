@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ali Mokhtari’s interactive experiment with a jeweler, a spoken question and two synthetic signals that leave exactly the same outline.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Did you get there? · Ali Lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f8f1;color:#122f29;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+main,header,footer{width:min(90%,1020px);margin:auto}
+header,footer,.topline,.controls,.meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #c9d6cb;padding:18px 0}
+a{color:#085742;text-underline-offset:4px}
+.brand{text-decoration:none;letter-spacing:-.03em;font-weight:700;font-size:18px}
+header span{font-size:14px;color:#4d625b}
+nav{display:flex;gap:16px}
+nav a{font-size:15px}
+[aria-current=page]{font-weight:bold;text-decoration:none}
+[lang=en] .fa,[lang=fa] .en{display:none!important}
+:lang(fa){font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center;padding:56px 0 42px}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;letter-spacing:-.04em}
+h1{font-size:clamp(48px,6.6vw,82px);text-wrap:balance}
+h2{font-size:clamp(29px,4vw,48px)}
+h1:lang(fa),h2:lang(fa){font-family:Tahoma,Arial,sans-serif;letter-spacing:0;font-weight:700;line-height:1.5}
+.eyebrow,.meta,.tag{font:600 12px/1.5 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.08em}
+.eyebrow{margin-bottom:14px;color:#0b644c}
+.intro p{font-size:clamp(16px,1.8vw,20px)}
+.panel{border-radius:20px;overflow:hidden;background:#102c27;color:#f8f8f1;box-shadow:0 12px 32px #102c2712}
+.topline{padding:24px 32px 0;color:#cee4d7}
+.meta{padding:0 32px 22px;color:#ffcf85}
+#shape{width:100%;display:block}
+.controls{padding:20px 32px;background:#1a3e36}
+.toggle{display:flex;gap:6px;max-width:100%}
+button{color:#ffefcd;border:1px solid #83a89b;font:600 15px/1.2 Arial,sans-serif;padding:13px 20px;cursor:pointer;background:none;border-radius:20px;min-height:44px}
+button[aria-pressed=true]{color:#102c27;background:#ffcd83;border-color:#ffcd83}
+a:focus-visible,button:focus-visible{outline:3px solid #df702d;outline-offset:3px}
+#microscope{width:100%;max-width:340px;display:block}
+.lesson{padding:48px 0;display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.lesson p{margin-bottom:14px}
+.lesson h2{margin-bottom:20px}
+footer{padding:22px 0 46px;border-top:1px solid #c9d6cb;font-size:15px}
+bdi{unicode-bidi:isolate}
+@media(max-width:750px){
+.intro,.lesson{grid-template-columns:minmax(0,1fr);gap:20px;padding:32px 0}
+header span{display:none}.topline{padding:18px 18px 0}.meta{padding:0 18px 18px}.controls{padding:18px;justify-content:center;gap:16px}.tag,.meta{font-size:10px}
+button{font-size:14px;padding:11px 15px} h1{font-size:clamp(42px,11vw,62px)}
+#shape{margin:14px 0}.lesson h2{margin-bottom:0}
+}
+</style>
+</head>
+<body>
+<header><a href="https://github.com/alimokhtari-ai" class="brand" dir="ltr">Ali Mokhtari <span> &nbsp; / &nbsp; Ali Lab</span></a>
+<nav dir="ltr" aria-label="Language"><a href="?lang=en" id="en" hreflang="en">English</a><a href="?lang=fa" id="fa" hreflang="fa">فارسی</a></nav></header>
+<main>
+<section class="intro">
+<div><div class="eyebrow" dir="ltr">01 &nbsp; / &nbsp; Voice to form</div>
+<h1 class="en">Did you get there?</h1><h1 class="fa">رسیدی؟</h1></div>
+<p class="en">My mum and I could say exactly the same word. A jeweler engraving it would make two identical pieces. What I’d want to keep is the way she says it. How much of that survives in a line?</p>
+<p class="fa">اگه من و مامانم هر دو بگیم «رسیدی؟»، طلافروش باید دو تا گردنبند متفاوت تحویلمون بده؟ اگه کلمه رو حک کنه، جفتش یکی می‌شه. من دلم برای اون مدلی تنگ می‌شه که مامانم می‌گه «رسیدی؟»</p>
+</section>
+<section class="panel" aria-label="Signal comparison">
+<div class="topline"><b class="en">Switch signals. Does the pendant change?</b><b class="fa">سیگنال رو عوض کن. طرح گردنبند عوض می‌شه؟</b><span class="tag" dir="ltr">Synthetic · 1.8 s</span></div>
+<svg id="shape" viewBox="0 0 1200 292" role="img" aria-label="A gold pendant drawn from 180 normalized peak amplitudes">
+<g stroke="#f6bc67" fill="none" stroke-width="3">
+<path d="M0 22 Q54 132 128 150 M1072 150 Q1146 132 1200 22 M144 151H1056"/>
+<circle cx="136" cy="151" r="8"/><circle cx="1064" cy="151" r="8"/>
+<path id="bars" stroke-linecap="round"/></g></svg>
+<div class="meta" dir="ltr"><span id="frequency"></span><span id="matches"></span></div>
+<div class="controls">
+<div class="toggle" role="group" aria-label="Signal frequency" dir="ltr"><button type="button" aria-pressed="true">A · 200 Hz</button><button type="button" aria-pressed="false">B · 400 Hz</button></div>
+<svg id="microscope" viewBox="0 0 340 78" role="img" aria-label="Detail of one ten millisecond window">
+<path stroke="#648374" d="M0 28H340" fill="none"/><path id="wave" stroke="#ffe0a6" stroke-width="2.2" fill="none"/>
+<text id="caption" x="170" y="74" text-anchor="middle" fill="#d5efdc" font-family="monospace" font-size="12" direction="ltr"></text></svg>
+</div></section>
+<noscript>Enable JavaScript to compare the two synthetic signals. For the offline version use the Python link below.</noscript>
+<section class="lesson"><div>
+<h2 class="en">Two signals.<br>One outline.</h2><h2 class="fa">دو سیگنال، یک طرح.</h2>
+</div><div>
+<p class="en"><b id="difference"></b> of the 14,400 samples differ. The little graph shows 10 milliseconds. One signal makes two cycles in that time, the other four. Both reach the same peak in every window, and the drawing keeps only those peaks.</p>
+<p class="fa">از ۱۴٬۴۰۰ نمونه، <b id="different-fa"></b> تا با هم فرق دارن. توی نمودار کوچیک، یکی در ۱۰ میلی‌ثانیه دو بار نوسان می‌کنه و اون یکی چهار بار. اما هر دو در هر بازه به یه ارتفاع می‌رسن. طرح فقط همون ارتفاع‌ها رو نگه می‌داره.</p>
+<p class="en">I’d ask AI for ways to frame the line, then check whether the designer moved a peak. The line itself comes from simple arithmetic. It can carry a memory without proving whose voice it was.</p>
+<p class="fa">از هوش مصنوعی می‌پرسم چطور می‌شه این خط رو قاب گرفت. بعد طرح رو روی اصلش می‌ذارم تا ببینم قله‌ای جابه‌جا شده یا نه. خود خط رو با حساب ساده می‌کشم. می‌شه باهاش یاد کسی افتاد، ولی نمی‌شه از روش فهمید صدای کی بوده.</p>
+<p class="en">This constructed example runs silently in your browser. It uses no microphone or personal recordings.</p>
+<p class="fa">این مثال ساختگی و بی‌صداست. به میکروفون و فایل شخصی دسترسی نداره.</p>
+</div></section></main>
+<footer><a href="https://github.com/alimokhtari-ai/how-i-think"><span class="en">Reproduce with Python ↗</span><span class="fa">اجرای آزمایش با پایتون</span></a>
+<a href="https://github.com/alimokhtari-ai/before-the-prompt"><span class="en">Read Before the Prompt ↗</span><span class="fa">کتاب قبل از پرامپت</span></a>
+<a href="/">Portfolio ↗</a></footer>
+<script>
+const byId = id => document.getElementById(id);
+const fa = new URLSearchParams(location.search).get("lang") === "fa";
+document.documentElement.lang = fa ? "fa" : "en";
+document.documentElement.dir = fa ? "rtl" : "ltr";
+if (fa) document.title = "رسیدی؟ · آزمایشگاه علی";
+byId(fa ? "fa" : "en").setAttribute("aria-current","page");
+
+// Quantized peaks from trace.py's synthetic study. Each window is 80 samples at 8 kHz.
+const heights = [6, 9, 10, 19, 32, 41, 54, 89, 142, 141, 222, 336, 477, 497, 718, 1003, 1219, 1381, 1842, 2388, 2350, 3038, 3739, 4506, 4451, 5292, 6011, 6504, 6731, 7298, 7697, 7124, 7963, 7968, 7810, 7205, 7458, 6888, 6275, 6152, 5531, 4749, 3894, 4002, 3276, 2660, 2176, 2183, 1898, 1899, 1819, 2294, 3195, 4552, 4689, 6719, 9197, 10806, 11791, 14044, 15647, 13874, 16047, 15491, 13790, 13141, 11575, 9149, 6961, 6925, 5351, 4365, 3706, 4014, 4189, 4785, 4426, 5638, 6591, 7619, 7512, 8579, 9339, 9682, 9998, 10325, 10372, 9147, 10169, 9620, 8925, 8186, 8034, 7016, 6049, 5916, 5087, 4241, 3471, 3577, 3089, 2813, 2420, 2795, 3017, 3473, 3346, 4149, 5102, 6139, 6248, 7547, 9091, 9864, 10693, 12342, 14064, 12874, 15609, 17068, 18315, 17745, 19135, 19803, 19674, 20000, 19729, 19261, 16950, 18309, 17095, 15716, 14045, 14081, 12481, 10879, 10526, 9317, 8035, 6821, 6958, 6144, 5685, 4932, 5517, 5559, 5735, 5376, 5968, 6059, 5978, 5910, 5664, 5079, 4245, 4376, 3540, 2725, 2204, 1979, 1354, 881, 789, 537, 312, 170, 163, 88, 43, 26, 20, 9, 4, 3, 1, 1, 0, 0, 0, 0];
+function synthesize(cycles) {
+  return heights.map(h => Array.from({length:80}, (_,i) =>
+    Math.round(h * Math.cos(2 * Math.PI * cycles * i / 80))));
+}
+function envelope(frames) {
+  const values = frames.map(frame => Math.max(...frame.map(Math.abs)));
+  const max = Math.max(...values);
+  return values.map(v => v / max);
+}
+const signals = [synthesize(2),synthesize(4)];
+const contours = signals.map(envelope);
+const equal = contours[0].filter((v,i) => v === contours[1][i]).length;
+const changed = signals[0].reduce((count, frame, i) =>
+  count + frame.filter((v,j) => v !== signals[1][i][j]).length,0);
+byId("difference").textContent = changed.toLocaleString("en-US");
+byId("different-fa").textContent = changed.toLocaleString("fa-IR");
+byId("matches").textContent = equal + " / 180 matching bars";
+const choices = document.querySelectorAll("button");
+function select(k) {
+  choices.forEach((b,i) => b.setAttribute("aria-pressed", String(k===i)));
+  byId("bars").setAttribute("d",contours[k].map((p,i) =>
+    "M"+(152+5*i)+" "+(151-96*p).toFixed(2)+"v"+(192*p).toFixed(2)).join(""));
+  const frame = signals[k][heights.indexOf(Math.max(...heights))];
+  byId("wave").setAttribute("d",frame.map((v,i) =>
+    (i===0?"M":"L")+(i*340/79).toFixed(2)+" "+(28-25*v/20000).toFixed(2)).join(""));
+  const hz = k ? 400 : 200;
+  byId("caption").textContent = "10 ms  /  "+(hz/100)+" cycles";
+  byId("frequency").textContent = "INPUT "+(k?"B":"A")+"   /   "+hz+" Hz";
+  byId("microscope").setAttribute("aria-label", fa ?
+    (k ? "چهار نوسان در ده میلی‌ثانیه" : "دو نوسان در ده میلی‌ثانیه") :
+    (hz/100)+" cycles in 10 milliseconds");
+}
+choices.forEach((button,k) => button.addEventListener("click",()=>select(k)));
+select(0);
+</script>
+</body></html>
