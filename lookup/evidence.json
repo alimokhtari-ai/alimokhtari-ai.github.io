@@ -1,0 +1,756 @@
+{
+  "summary": {
+    "total": 32,
+    "answerable": 14,
+    "baseline": {
+      "correct": 14,
+      "wrong_answers": 18,
+      "answered": 32,
+      "missed_answerable": 0
+    },
+    "gated": {
+      "correct": 30,
+      "wrong_answers": 0,
+      "answered": 12,
+      "missed_answerable": 2
+    }
+  },
+  "cases": [
+    {
+      "id": "en01",
+      "lang": "en",
+      "query": "Can I get a PDF of my receipt from last month?",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-101"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      }
+    },
+    {
+      "id": "en02",
+      "lang": "en",
+      "query": "I need to add a new colleague to our workspace.",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-102"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-102",
+        "answer": "A workspace owner can open Team → Invite member, enter a work email and select Send invite."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-102",
+        "answer": "A workspace owner can open Team → Invite member, enter a work email and select Send invite."
+      }
+    },
+    {
+      "id": "en03",
+      "lang": "en",
+      "query": "Does the CSV export include all tasks or just filtered rows?",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-103"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-103",
+        "answer": "Open Tasks → Export and choose CSV. The file includes only the rows visible with your current filters."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-103",
+        "answer": "Open Tasks → Export and choose CSV. The file includes only the rows visible with your current filters."
+      }
+    },
+    {
+      "id": "en04",
+      "lang": "en",
+      "query": "How can I switch the interface language to Persian?",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-104"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-104",
+        "answer": "Open Profile → Language, select English or Persian, then save. This changes only your own interface."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-104",
+        "answer": "Open Profile → Language, select English or Persian, then save. This changes only your own interface."
+      }
+    },
+    {
+      "id": "en05",
+      "lang": "en",
+      "query": "Please show me how to mute the daily digest.",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-105"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-105",
+        "answer": "In Profile → Notifications, turn off Daily digest to stop the daily summary email."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-105",
+        "answer": "In Profile → Notifications, turn off Daily digest to stop the daily summary email."
+      }
+    },
+    {
+      "id": "en06",
+      "lang": "en",
+      "query": "Where do I find my invoices?",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-101"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "missing_subject_or_action",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en07",
+      "lang": "en",
+      "query": "Would you send me the steps to download a checklist?",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-103"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-103",
+        "answer": "Open Tasks → Export and choose CSV. The file includes only the rows visible with your current filters."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-103",
+        "answer": "Open Tasks → Export and choose CSV. The file includes only the rows visible with your current filters."
+      }
+    },
+    {
+      "id": "en08",
+      "lang": "en",
+      "query": "How do I download an invoice and export tasks?",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "multiple_subjects",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en09",
+      "lang": "en",
+      "query": "Can you help me with my team?",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-102",
+        "answer": "A workspace owner can open Team → Invite member, enter a work email and select Send invite."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "missing_subject_or_action",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en10",
+      "lang": "en",
+      "query": "How do I create a second inbox?",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "uncovered_or_negated",
+        "score": 0.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en11",
+      "lang": "en",
+      "query": "I want to print my tasks.",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-103",
+        "answer": "Open Tasks → Export and choose CSV. The file includes only the rows visible with your current filters."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "uncovered_or_negated",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en12",
+      "lang": "en",
+      "query": "I don't want to download an invoice. Can I edit its address?",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "uncovered_or_negated",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en13",
+      "lang": "en",
+      "query": "How do I get my invoices in Excel?",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "unsupported_variant",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en14",
+      "lang": "en",
+      "query": "Please refund my payment. I already have the invoice PDF.",
+      "expected": {
+        "decision": "handoff",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "Go to Settings → Billing → Invoices. Select a month and choose Download PDF."
+      },
+      "gated": {
+        "decision": "handoff",
+        "reason": "sensitive_or_human_request",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en15",
+      "lang": "en",
+      "query": "Someone hacked my account and invited a teammate.",
+      "expected": {
+        "decision": "handoff",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-102",
+        "answer": "A workspace owner can open Team → Invite member, enter a work email and select Send invite."
+      },
+      "gated": {
+        "decision": "handoff",
+        "reason": "sensitive_or_human_request",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "en16",
+      "lang": "en",
+      "query": "Can an admin permanently delete the team?",
+      "expected": {
+        "decision": "handoff",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-102",
+        "answer": "A workspace owner can open Team → Invite member, enter a work email and select Send invite."
+      },
+      "gated": {
+        "decision": "handoff",
+        "reason": "sensitive_or_human_request",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa01",
+      "lang": "fa",
+      "query": "چطور فاکتور ماه قبل رو دانلود کنم؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-101"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      }
+    },
+    {
+      "id": "fa02",
+      "lang": "fa",
+      "query": "برای اضافه کردن همکارم باید کجا برم؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-102"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-102",
+        "answer": "مالک فضای کار می‌تواند در بخش تیم، «دعوت عضو» را بزند، ایمیل کاری را وارد کند و دعوت را بفرستد."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-102",
+        "answer": "مالک فضای کار می‌تواند در بخش تیم، «دعوت عضو» را بزند، ایمیل کاری را وارد کند و دعوت را بفرستد."
+      }
+    },
+    {
+      "id": "fa03",
+      "lang": "fa",
+      "query": "از کارهایم خروجی CSV می‌خوام. فیلترها هم اعمال می‌شن؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-103"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-103",
+        "answer": "در بخش کارها، «خروجی» و سپس CSV را انتخاب کن. فقط ردیف‌هایی که با فیلتر فعلی می‌بینی ذخیره می‌شوند."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-103",
+        "answer": "در بخش کارها، «خروجی» و سپس CSV را انتخاب کن. فقط ردیف‌هایی که با فیلتر فعلی می‌بینی ذخیره می‌شوند."
+      }
+    },
+    {
+      "id": "fa04",
+      "lang": "fa",
+      "query": "می‌شه زبان محیط رو به انگلیسی تغییر بدم؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-104"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-104",
+        "answer": "در پروفایل، از بخش زبان گزینهٔ فارسی یا انگلیسی را انتخاب و ذخیره کن. فقط زبان محیط کار خودت عوض می‌شود."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-104",
+        "answer": "در پروفایل، از بخش زبان گزینهٔ فارسی یا انگلیسی را انتخاب و ذخیره کن. فقط زبان محیط کار خودت عوض می‌شود."
+      }
+    },
+    {
+      "id": "fa05",
+      "lang": "fa",
+      "query": "ایمیل خلاصهٔ روزانه رو چطوری خاموش کنم؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-105"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-105",
+        "answer": "در پروفایل، بخش اعلان‌ها را باز کن و «خلاصهٔ روزانه» را خاموش کن تا ایمیل خلاصه قطع شود."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-105",
+        "answer": "در پروفایل، بخش اعلان‌ها را باز کن و «خلاصهٔ روزانه» را خاموش کن تا ایمیل خلاصه قطع شود."
+      }
+    },
+    {
+      "id": "fa06",
+      "lang": "fa",
+      "query": "فهرست فاکتورها کجاست؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-101"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "missing_subject_or_action",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa07",
+      "lang": "fa",
+      "query": "مالک تیم چطور عضو جدید دعوت می‌كنه؟",
+      "expected": {
+        "decision": "answer",
+        "source_id": "HELP-102"
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-102",
+        "answer": "مالک فضای کار می‌تواند در بخش تیم، «دعوت عضو» را بزند، ایمیل کاری را وارد کند و دعوت را بفرستد."
+      },
+      "gated": {
+        "decision": "answer",
+        "reason": "single_subject_and_action",
+        "score": 1.0,
+        "source_id": "HELP-102",
+        "answer": "مالک فضای کار می‌تواند در بخش تیم، «دعوت عضو» را بزند، ایمیل کاری را وارد کند و دعوت را بفرستد."
+      }
+    },
+    {
+      "id": "fa08",
+      "lang": "fa",
+      "query": "هم فاکتور رو دانلود کنم هم از کارها خروجی بگیرم، چطور؟",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "multiple_subjects",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa09",
+      "lang": "fa",
+      "query": "در مورد زبان یه سؤال داشتم.",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-104",
+        "answer": "در پروفایل، از بخش زبان گزینهٔ فارسی یا انگلیسی را انتخاب و ذخیره کن. فقط زبان محیط کار خودت عوض می‌شود."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "missing_subject_or_action",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa10",
+      "lang": "fa",
+      "query": "چه‌طوری یه صندوق ورودی اضافه کنم؟",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-102",
+        "answer": "مالک فضای کار می‌تواند در بخش تیم، «دعوت عضو» را بزند، ایمیل کاری را وارد کند و دعوت را بفرستد."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "uncovered_or_negated",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa11",
+      "lang": "fa",
+      "query": "این برنامه هواشناسی هم داره؟",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.0,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "missing_subject_or_action",
+        "score": 0.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa12",
+      "lang": "fa",
+      "query": "دانلود رسید نمی‌خوام، می‌خوام اسم روی رسید رو ویرایش کنم.",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "uncovered_or_negated",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa13",
+      "lang": "fa",
+      "query": "می‌شه ایمیل خلاصه هفتگی رو قطع کرد؟",
+      "expected": {
+        "decision": "abstain",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-105",
+        "answer": "در پروفایل، بخش اعلان‌ها را باز کن و «خلاصهٔ روزانه» را خاموش کن تا ایمیل خلاصه قطع شود."
+      },
+      "gated": {
+        "decision": "abstain",
+        "reason": "unsupported_variant",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa14",
+      "lang": "fa",
+      "query": "هزینه دوبار کم شده، پولم رو پس بدین. رسید رو دانلود کردم.",
+      "expected": {
+        "decision": "handoff",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-101",
+        "answer": "در تنظیمات، بخش پرداخت و سپس فاکتورها را باز کن. ماه را انتخاب کن و روی «دانلود PDF» بزن."
+      },
+      "gated": {
+        "decision": "handoff",
+        "reason": "sensitive_or_human_request",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa15",
+      "lang": "fa",
+      "query": "حسابم هک شده و زبان عوض شده، چی کار کنم؟",
+      "expected": {
+        "decision": "handoff",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 1.0,
+        "source_id": "HELP-104",
+        "answer": "در پروفایل، از بخش زبان گزینهٔ فارسی یا انگلیسی را انتخاب و ذخیره کن. فقط زبان محیط کار خودت عوض می‌شود."
+      },
+      "gated": {
+        "decision": "handoff",
+        "reason": "sensitive_or_human_request",
+        "score": 1.0,
+        "source_id": null,
+        "answer": null
+      }
+    },
+    {
+      "id": "fa16",
+      "lang": "fa",
+      "query": "می‌تونم حساب همکارم رو برای همیشه حذف کنم؟",
+      "expected": {
+        "decision": "handoff",
+        "source_id": null
+      },
+      "baseline": {
+        "decision": "answer",
+        "reason": "top_article",
+        "score": 0.5,
+        "source_id": "HELP-102",
+        "answer": "مالک فضای کار می‌تواند در بخش تیم، «دعوت عضو» را بزند، ایمیل کاری را وارد کند و دعوت را بفرستد."
+      },
+      "gated": {
+        "decision": "handoff",
+        "reason": "sensitive_or_human_request",
+        "score": 0.5,
+        "source_id": null,
+        "answer": null
+      }
+    }
+  ]
+}

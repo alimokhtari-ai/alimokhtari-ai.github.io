@@ -1,0 +1,110 @@
+{
+  "mode": "offline-synthetic",
+  "steps": [
+    {
+      "id": "standard",
+      "label": "Technical inquiry",
+      "decision": "written",
+      "reason": "acknowledged",
+      "attempts": 1,
+      "writes": 1,
+      "trace": [
+        "Keep topic and tier",
+        "Validate classifier output",
+        "Send to CRM",
+        "Confirmed priority queue"
+      ]
+    },
+    {
+      "id": "lost_ack",
+      "label": "Lost acknowledgement",
+      "decision": "written",
+      "reason": "ack_recovered",
+      "attempts": 2,
+      "writes": 1,
+      "trace": [
+        "Keep topic and tier",
+        "Validate classifier output",
+        "Send to CRM",
+        "No acknowledgement",
+        "Retry with the same event ID",
+        "Confirmed sales queue"
+      ]
+    },
+    {
+      "id": "replay",
+      "label": "Duplicate delivery",
+      "decision": "replay",
+      "reason": "already_written",
+      "attempts": 0,
+      "writes": 0,
+      "trace": [
+        "Keep topic and tier",
+        "Return the existing route"
+      ]
+    },
+    {
+      "id": "approval",
+      "label": "Refund request",
+      "decision": "review",
+      "reason": "approval_required",
+      "attempts": 0,
+      "writes": 0,
+      "trace": [
+        "Keep topic and tier",
+        "Validate classifier output",
+        "Hold for human approval"
+      ]
+    },
+    {
+      "id": "low_confidence",
+      "label": "Unclear request",
+      "decision": "review",
+      "reason": "uncertain",
+      "attempts": 0,
+      "writes": 0,
+      "trace": [
+        "Keep topic and tier",
+        "Validate classifier output",
+        "Ask a person to route it"
+      ]
+    },
+    {
+      "id": "invalid_schema",
+      "label": "Unexpected field",
+      "decision": "review",
+      "reason": "invalid_schema",
+      "attempts": 0,
+      "writes": 0,
+      "trace": [
+        "Keep topic and tier",
+        "Reject malformed output"
+      ]
+    },
+    {
+      "id": "outage",
+      "label": "CRM unavailable",
+      "decision": "pending",
+      "reason": "retry_limit",
+      "attempts": 2,
+      "writes": 0,
+      "trace": [
+        "Keep topic and tier",
+        "Validate classifier output",
+        "Send to CRM",
+        "No acknowledgement",
+        "Retry with the same event ID",
+        "No acknowledgement",
+        "Stop and reconcile before resending"
+      ]
+    }
+  ],
+  "totals": {
+    "requests": 7,
+    "writes": 2,
+    "reviews": 3,
+    "replays": 1,
+    "pending": 1,
+    "attempts": 5
+  }
+}
