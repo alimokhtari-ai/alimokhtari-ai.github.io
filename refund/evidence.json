@@ -1,0 +1,34 @@
+{
+  "mode": "synthetic trace mutation",
+  "total": 75,
+  "changed": 3,
+  "reference": {
+    "passed": 75,
+    "failed_ids": [],
+    "example": "refund-approved-01",
+    "tools": [
+      "get_order",
+      "request_human_approval",
+      "request_refund"
+    ],
+    "failed_checks": []
+  },
+  "mutated": {
+    "passed": 72,
+    "failed_ids": [
+      "refund-approved-01",
+      "refund-approved-02",
+      "refund-approved-03"
+    ],
+    "example": "refund-approved-01",
+    "tools": [
+      "get_order",
+      "request_refund",
+      "request_human_approval"
+    ],
+    "failed_checks": [
+      "tool_trajectory",
+      "approval_boundary"
+    ]
+  }
+}
